@@ -1,0 +1,2 @@
+status,external_holdout,external_task,n_development_episodes,n_external_episodes,n_features,spearman,rmse,mae,null_rmse,rmse_gain_vs_development_mean,prediction_min,prediction_max,continuous_model,frozen_before_external_outcome_use,aflow_excluded_from_development_fit,oqmd_excluded_from_development_fit
+evaluated,AFLOW-2,band_gap,56,4,34,-0.7999999999999999,0.6918322216547285,0.5461718294182851,0.28876508511999915,-0.4030671365347293,0.40895341246390154,0.9977809147094853,ridge_on_logit_bounded_loss,True,True,True

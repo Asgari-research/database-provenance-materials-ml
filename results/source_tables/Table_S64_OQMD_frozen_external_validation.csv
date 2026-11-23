@@ -1,0 +1,2 @@
+status,external_holdout,n_development_episodes,n_external_episodes,n_features,spearman,rmse,mae,null_rmse,rmse_gain_vs_development_mean,prediction_min,prediction_max,continuous_model,frozen_before_external_outcome_use
+evaluated,OQMD,56,4,34,0.39999999999999997,0.5060784507131746,0.4866742122594308,0.18125499089749336,-0.3248234598156812,0.7766217780976683,0.9865538130903257,ridge_on_logit_bounded_loss,True

@@ -1,0 +1,13 @@
+timestamp,event,path,size_mb,records_seen,vector_records,reservoir_rows,modal_vector_length,formation_energy_rows_in_reservoir,band_gap_rows_in_reservoir,energy_like_keys,gap_like_keys,example_record_keys,rows,formation_energy_rows,band_gap_rows,harmonized_cfid_features,shared_cfid_features,all_transfer_metric_rows,oqmd_transfer_metric_rows,n_columns,transfer_rows,contains_oqmd
+2026-09-27T17:19:45,file_found,E:\projects\our_group\ai\project_data\data_raw\paper1_database_imprint\raw\jarvis\oqmd_3d\extracted\CFID_OQMD_460k.json,9178.439,,,,,,,,,,,,,,,,,,,
+2026-09-27T19:38:14,schema_scanned,,,460046.0,460046.0,24000.0,1557.0,16254.0,0.0,form_energy;total_energy,,"[""id"", ""desc"", ""atoms"", ""form_energy"", ""total_energy"", ""stable""]",,,,,,,,,,
+2026-09-27T19:38:15,harmonized_table_ready,,,,,,,,,,,,24000.0,16254.0,0.0,192.0,,,,,,
+2026-09-27T19:38:23,transfer_preflight,,,,,,,,,,,,,16254.0,0.0,,192.0,,,,,
+2026-09-27T19:50:54,multisource_complete,,,,,,,,,,,,,,,,,84.0,36.0,,,
+2026-09-28T01:10:13,reused_cached_oqmd,,,,,,,,,,,,24000.0,16254.0,0.0,,,,,196.0,,
+2026-09-28T11:44:37,reused_external_multisource_cache,,,,,,,,,,,,,,,,,,,,120.0,True
+2026-09-28T12:09:22,reused_cached_oqmd,,,,,,,,,,,,24000.0,16254.0,0.0,,,,,196.0,,
+2026-09-30T11:18:49,reused_external_multisource_cache,,,,,,,,,,,,,,,,,,,,120.0,True
+2026-09-30T11:44:22,reused_cached_oqmd,,,,,,,,,,,,24000.0,16254.0,0.0,,,,,196.0,,
+2026-10-02T00:16:07,reused_external_multisource_cache,,,,,,,,,,,,,,,,,,,,120.0,True
+2026-10-02T00:43:26,reused_cached_oqmd,,,,,,,,,,,,24000.0,16254.0,0.0,,,,,196.0,,

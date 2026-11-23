@@ -1,0 +1,14 @@
+section,item,scope_or_uncertainty,interpretation,value_numeric,value_text
+Study architecture,MOF databases / source families profiled,file-level inventory,deep chemistry and provenance audit,9.0,9
+Study architecture,model-averaged deployment episodes,22 deployment relationships,seeds and model families are not counted as independent database-only evidence,69.0,69
+Headline result,Cp transfer-penalty reduction after geometry harmonization,n=6 paired temperature/direction cases,recoverable representation mismatch,0.8669272362613557,0.8669272362613557
+Headline result,QMOF feature-scope performance,full information → scope-controlled → geometry-only,near-perfect apparent performance collapses when information is restricted to deployment-compatible scope,0.9999971039086256,~1.00 → ~0.21 → ~0.12
+Held-out reliability,task-family-held-out failure AUROC,95% CI 0.545–0.858,"database-only, model-averaged risk",0.6941935483870967,0.6941935483870967
+Claim status,evidence gate,task / pair / domain / frozen external checks,provenance diagnostics are informative within some regimes but do not support a universal calibration across unseen provenance,,regime-dependent; universal calibration not supported
+External validation,OQMD frozen provenance test,4 external episodes,held out from development-stage risk fitting,1.0,True
+Integrity validation,CoRE human identity audit,"30/30 cases; matched=2, no-counterpart=26, insufficient=2",identity equivalence is gated rather than forced,1.0,True
+External validation,AFLOW-2 frozen provenance test,n=4 band-gap episodes; RMSE=0.692; null RMSE=0.289,second independent frozen source; excluded from development fitting,-0.7999999999999999,-0.7999999999999999
+Headline result,external false-elite fraction,n=12 model-averaged external relationships; range 0.31–0.89,candidate decisions can fail despite modest global rank degradation,0.6296520643306175,0.63 mean across 12 relationships; range 0.31–0.89
+Sensitivity analysis,AFLOW local band-gap learnability: frozen vs label-enriched reservoir,frozen reservoir ρ=0.110; label-enriched ρ=0.144,data-utilization sensitivity only; frozen AFLOW provenance test remains unchanged,0.1438702113632672,0.14387021136326722
+Practical adaptation,local-only destination learning evaluated,budgets 25/50/100/250/500/1000; destination-only ExtraTrees; matched-model sensitivity plus repeat-level bootstrap intervals,tests whether local evidence can outperform source transfer under provenance mismatch,1.0,True
+Practical adaptation,"metric-specific rather than universal recovery at 1,000 labels","RMSE, Spearman and false-elite rate are reported independently",local labels can repair one deployment axis without repairing another,,3/16 strategy-episode rows jointly improve rank + elite selection

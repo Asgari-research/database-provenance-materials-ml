@@ -1,0 +1,6 @@
+scope,display_label,mean_spearman
+full_features,Full feature set,0.9999971039086256
+remove_same_functional_outputs,Without same-functional outputs,0.2120681615097087
+remove_bandgap_energy_homo_lumo_like,Without band-gap / energy / HOMO-LUMO-like outputs,0.2120681615097087
+geometry_plus_composition,Geometry + composition,0.1151331238712355
+geometry_only,Geometry only,0.1151331238712355

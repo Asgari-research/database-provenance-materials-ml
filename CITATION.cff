@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code or the frozen results, please cite the associated publication when available and this software archive."
+title: "Database provenance in materials machine learning: code and source data"
+type: software
+authors:
+  - family-names: Asgari
+    given-names: Mehrdad
+version: "1.0.0"
+date-released: 2026-11-23
+keywords:
+  - materials informatics
+  - database provenance
+  - materials machine learning
+  - out-of-distribution validation
+  - metal-organic frameworks

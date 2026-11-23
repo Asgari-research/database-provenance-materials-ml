@@ -1,0 +1,9 @@
+*.pdf binary
+*.parquet binary
+*.xlsx binary
+*.pkl.gz binary
+*.png binary
+*.svg text
+*.py text eol=lf
+*.md text eol=lf
+*.csv text

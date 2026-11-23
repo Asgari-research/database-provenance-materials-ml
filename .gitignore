@@ -1,0 +1,30 @@
+# Python and local tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# These paths are local runtime data, not the curated results/ supplied here.
+/data_raw/
+/raw/
+/local_data/
+/runs/
+/results_generated/
+/_scratch/
+/checkpoints/
+*.log
+*.tmp
+*.bak
+*.aux
+*.synctex.gz
+
+# Do not ignore *.parquet, *.pkl.gz, PDFs or Excel workbooks:
+# frozen source data in results/ must be committed.

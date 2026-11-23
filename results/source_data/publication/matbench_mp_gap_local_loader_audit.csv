@@ -1,0 +1,2 @@
+task,source_file,loader,matminer_required,rows_available_from_index,rows_requested,rows_featurized,n_numeric_features,columns_json
+matbench_mp_gap,E:\projects\our_group\ai\project_data\data_raw\paper1_database_imprint\raw\matbench\matbench_mp_gap\extracted\matbench_mp_gap.json,direct_local_split_json_stream,False,106113,24000,24000,17,"[""structure"", ""gap pbe""]"
