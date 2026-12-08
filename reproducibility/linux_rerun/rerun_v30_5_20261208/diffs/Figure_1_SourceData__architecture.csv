@@ -1,0 +1,6 @@
+row,column,frozen,rerun
+0,value,9,8
+9,value,0.6296520643306175,0.6319762114400406
+10,value,0.1438702113632672,0.1432262509675966
+9,scope_or_uncertainty,n=12 model-averaged external relationships; range 0.31–0.89,n=12 model-averaged external relationships; range 0.31–0.90
+10,scope_or_uncertainty,frozen reservoir ρ=0.110; label-enriched ρ=0.144,frozen reservoir ρ=0.110; label-enriched ρ=0.143

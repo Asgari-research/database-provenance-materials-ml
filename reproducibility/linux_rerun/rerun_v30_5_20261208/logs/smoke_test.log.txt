@@ -1,0 +1,1 @@
+PASS: destination-only ExtraTrees comparator is finite and bounded by destination training support

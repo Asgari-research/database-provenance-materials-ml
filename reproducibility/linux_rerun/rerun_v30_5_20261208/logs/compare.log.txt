@@ -1,0 +1,11 @@
+# Database provenance: rerun vs frozen results
+
+Rerun: `rerun_v30_5`
+
+Status counts: CLOSE 2, DIFFERENT 34, IDENTICAL 22, MISSING 1
+
+IDENTICAL: every cell equal (numbers within relative 1e-09; folder prefixes ignored). CLOSE: numbers within relative 0.0001. DIFFERENT: anything else; first differing cells are in `diffs/`.
+
+
+Headline checks on the rerun: 17 of 17 PASS
+Report: ~/dbprov_runs/report_rerun_v30_5/REPRODUCIBILITY_REPORT.md

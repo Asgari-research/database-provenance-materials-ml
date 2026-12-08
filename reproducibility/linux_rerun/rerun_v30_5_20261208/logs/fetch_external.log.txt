@@ -1,0 +1,35 @@
+
+[matbench_mp_gap] Matbench v0.1, 106,113 entries
+    downloaded matbench_mp_gap.json.gz (0.13 GiB)
+
+[matbench_mp_e_form] Matbench v0.1, 132,752 entries
+    downloaded matbench_mp_e_form.json.gz (0.16 GiB)
+
+[cfid_3d] JARVIS cfid_3d 2021-08-18, 55,723 records
+    downloaded cfid_3d-8-18-2021.json.zip (0.42 GiB)
+    extracting cfid_3d-8-18-2021.json (1.21 GiB)
+    archive deleted (checksum kept in the manifest)
+
+[mp_3d_2020] JARVIS mp_3d_2020, 126,335 records
+    downloaded all_mp.json.zip (0.99 GiB)
+    extracting all_mp.json (2.77 GiB)
+    archive deleted (checksum kept in the manifest)
+
+[dft_3d] JARVIS-DFT 3D 2025-09-24
+    downloaded jdft_3d-9-24-2025.json.zip (0.05 GiB)
+    extracting jdft_3d-9-24-2025.json (0.24 GiB)
+    archive deleted (checksum kept in the manifest)
+
+[aflow2] AFLOW-2 CFID, 420,135 records
+    downloaded CFID_AFLOW2.json.zip (2.90 GiB)
+    extracting CFID_AFLOW2.json (8.42 GiB)
+    wrote aflow2/metadata (source URL; schema summary recovered from Table S80B)
+    archive deleted (checksum kept in the manifest)
+
+[oqmd_3d] OQMD CFID 460k (JARVIS), 460,046 records
+    downloaded CFID_OQMD_460k.json.zip (3.05 GiB)
+    extracting CFID_OQMD_460k.json (8.96 GiB)
+    size matches the original run (9178.439 MiB)
+    archive deleted (checksum kept in the manifest)
+
+Manifest: /mnt/dbprov/dbprov_runs/dbprov_fetch/external_inputs_manifest.csv
