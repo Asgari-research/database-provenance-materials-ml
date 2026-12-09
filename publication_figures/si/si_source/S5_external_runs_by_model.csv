@@ -1,0 +1,4 @@
+model,mean_penalty,n_runs
+extra_trees,0.11599326518901228,40
+hist_gradient_boosting,0.1320519242583135,40
+ridge,0.11583972358956589,40

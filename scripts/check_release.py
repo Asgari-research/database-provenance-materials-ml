@@ -16,6 +16,18 @@ def digest(path):
             h.update(block)
     return h.hexdigest()
 
+TEXT_SUFFIXES = {'.py', '.md', '.csv', '.txt', '.json', '.yml', '.yaml', '.cff', '.svg', '.ps1', '.sh', '.bat', ''}
+
+def matches(path, size, sha):
+    """True if the file matches the manifest entry byte for byte or, for text files, apart from
+    CRLF/LF line endings (git normalises these on checkout, so both forms are legitimate)."""
+    if path.stat().st_size == size and digest(path) == sha:
+        return True
+    if path.suffix.lower() not in TEXT_SUFFIXES and path.name not in {'LICENSE', 'VERSION'}:
+        return False
+    lf = path.read_bytes().replace(b'\r\n', b'\n')
+    return sha in {hashlib.sha256(lf).hexdigest(), hashlib.sha256(lf.replace(b'\n', b'\r\n')).hexdigest()}
+
 def check(condition, message):
     if not condition:
         raise AssertionError(message)
@@ -26,8 +38,7 @@ def main():
     for r in lines:
         path = ROOT / r['path']
         check(path.is_file(), f'Missing: {r["path"]}')
-        check(int(r['size_bytes']) == path.stat().st_size, f'Length differs: {r["path"]}')
-        check(digest(path) == r['sha256'], f'Checksum differs: {r["path"]}')
+        check(matches(path, int(r['size_bytes']), r['sha256']), f'Checksum differs: {r["path"]}')
 
     # PDF structure can be checked without needing the TeX sources.
     try:

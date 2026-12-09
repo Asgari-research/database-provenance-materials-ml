@@ -1,0 +1,10 @@
+source_label,profiled_files,median_sampled_missingness_pct,provenance
+core_mof_2024,395,0.0,read back from the vector graphics of the frozen v30.6 Figure S1 (the per-file profile / pairwise table behind it is not part of the frozen package)
+mofsimplify,49,0.0,read back from the vector graphics of the frozen v30.6 Figure S1 (the per-file profile / pairwise table behind it is not part of the frozen package)
+arc_mof,27,0.0,read back from the vector graphics of the frozen v30.6 Figure S1 (the per-file profile / pairwise table behind it is not part of the frozen package)
+mosaec_db,21,0.0,read back from the vector graphics of the frozen v30.6 Figure S1 (the per-file profile / pairwise table behind it is not part of the frozen package)
+qmof,7,0.0,read back from the vector graphics of the frozen v30.6 Figure S1 (the per-file profile / pairwise table behind it is not part of the frozen package)
+unknown,6,0.0,read back from the vector graphics of the frozen v30.6 Figure S1 (the per-file profile / pairwise table behind it is not part of the frozen package)
+csd_mof_collection,4,0.0,read back from the vector graphics of the frozen v30.6 Figure S1 (the per-file profile / pairwise table behind it is not part of the frozen package)
+core_mof_2025,2,0.01262,read back from the vector graphics of the frozen v30.6 Figure S1 (the per-file profile / pairwise table behind it is not part of the frozen package)
+csd_modified,2,0.00477,read back from the vector graphics of the frozen v30.6 Figure S1 (the per-file profile / pairwise table behind it is not part of the frozen package)

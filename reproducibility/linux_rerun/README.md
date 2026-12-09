@@ -68,4 +68,4 @@ full path (`valid`, `process`, `charge`, `2024`, …); stage 4 checks that the c
 - The original run was on Windows; its lightgbm and openpyxl versions were not recorded.
 - `scripts/check_release.py` reports a length mismatch on any git checkout. `FILE_MANIFEST.csv` records hashes of
   files with Windows (CRLF) line endings, while `.gitattributes` makes git store 32 CSV/MD/TXT files with LF. The
-  contents are the same: `verify_repo.py` matches all manifest files once line endings are allowed to differ.
+  contents are the same: `verify_repo.py` matches all manifest files once line endings are allowed to differ. Since release 1.1.0, `check_release.py` itself compares text files with line endings normalised, so it passes on a git checkout.

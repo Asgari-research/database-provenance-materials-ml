@@ -15,3 +15,5 @@ The workbooks retain their own field names and therefore remain the authoritativ
 `results/source_tables/` contains the source CSV tables from the uploaded submission archive: Table 1 and the S31, S52, S53, S59, S63, S63C, S64, S69B, S79, S80, S80B, S82, S87C and S88H analysis tables. Further QA tables mentioned by the *full-run* bundling script, such as S88F, S88G, S90 and S91, were not supplied as standalone CSVs. Where present, relevant summaries remain accessible as sheets in the Figure 5 source workbook. The exact complete original results tree is needed to rerun the gated presentation bundle.
 
 Five main and eight SI figures are archived as PDF files. `scripts/plot_frozen_summaries.py` produces small, independently generated summaries from the CSV tables for quick inspection; it is not a pixel-exact figure reproduction tool.
+
+The figures exactly as submitted with the article are redrawn from these workbooks and tables by the scripts in `publication_figures/`, which also holds the submitted PDFs.

@@ -1,0 +1,6 @@
+outcome_axis,validation_scheme,n_episodes,n_groups,spearman,spearman_ci95_low,spearman_ci95_high
+prediction_loss,leave_one_task_family_out,56,11,0.3951604636779385,0.060718727463348,0.7282278181023971
+prediction_loss,leave_one_database_pair_out,56,9,-0.2217892848311569,-0.6903451968507902,0.1860357925761883
+prediction_loss,leave_one_domain_family_out,56,3,-0.2234075186039677,-0.5340068225204617,-0.0328160308679512
+screening_loss,leave_one_database_pair_out,14,7,0.0882033490785942,-0.715587175324727,0.5954758994564071
+prediction_loss,leave_one_task_family_out_excluding_target_tail,54,11,0.2855019154685752,0.0741658147451479,0.5775156848365762
