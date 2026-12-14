@@ -1,0 +1,22 @@
+External inputs as the pipeline resolves them
+  external root: ~/dbprov_data/data_raw/paper1_database_imprint
+  dft_3d               ~/dbprov_data/data_raw/paper1_database_imprint/raw/jarvis/dft_3d/extracted/jdft_3d-9-24-2025.json
+  cfid_3d              ~/dbprov_data/data_raw/paper1_database_imprint/raw/jarvis/cfid_3d/extracted/cfid_3d-8-18-2021.json
+  mp_3d_2020           ~/dbprov_data/data_raw/paper1_database_imprint/raw/jarvis/mp_3d_2020/extracted/all_mp.json
+  matbench_mp_e_form   ~/dbprov_data/data_raw/paper1_database_imprint/raw/matbench/matbench_mp_e_form/extracted/matbench_mp_e_form.json
+  matbench_mp_gap      ~/dbprov_data/data_raw/paper1_database_imprint/raw/matbench/matbench_mp_gap/extracted/matbench_mp_gap.json
+  oqmd_3d              ~/dbprov_data/data_raw/paper1_database_imprint/raw/jarvis/oqmd_3d/extracted/CFID_OQMD_460k.json
+  aflow2               ~/dbprov_data/data_raw/paper1_database_imprint/raw/jarvis/aflow2/extracted/CFID_AFLOW2.json  (manifest: True, schema: True)
+  project root:        /mnt/dbprov/dbprov_runs/Paper2_DT_AAA
+  30-case audit file:  /mnt/dbprov/dbprov_runs/Paper2_DT_AAA/Audit/Final_Audit_Files/Table_S60_crosswalk_human_audit_FINAL.csv
+  inventory file:      none (as expected; see runbook)
+  ijson backend:       yajl2_c
+
+Path-text rules (database and modality labels must not depend on the install folder)
+  508 table-like files checked; 0 label differences
+
+MOF inputs against the claim-ready historical list (SI Table S1)
+  508 of 508 files under data_raw present with the historical size
+  0 table-like files not in the list
+
+PREFLIGHT: PASS

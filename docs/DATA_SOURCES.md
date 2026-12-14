@@ -22,4 +22,20 @@ The sources do not all share equivalent target definitions or structure identiti
 
 The pipeline recursively discovers MOF tables under `--data-root`. Dedicated external loaders look under `<data-root>/paper1_database_imprint/raw/jarvis/` and `<data-root>/paper1_database_imprint/raw/matbench/`. AFLOW-2 is expected in its own `raw/jarvis/aflow2/` subtree, with associated provenance metadata. Use the pipeline's preflight messages to identify further required files.
 
-**Important limitation:** the exact original download manifest, raw archives and preparation scripts for every third-party input were not in the uploaded ZIPs. These source links are acquisition starting points, not a guarantee that a freshly downloaded snapshot reproduces the original 2026 run. A bit-for-bit rebuild will require the original dataset versions, processing provenance and intermediate data as a separate research archive.
+## Input versions used for the frozen run
+
+The external inputs below were identified from the frozen tables and used by the independent rerun (`reproducibility/linux_rerun/scripts/fetch_external.py` downloads and lays them out). Matbench files are checked against their published SHA-256; the JARVIS archives have no published hash, so the rerun records their SHA-256 in its `external_inputs_manifest.csv`.
+
+| Input | File | Download | Records |
+|---|---|---|---|
+| JARVIS-DFT 3D, 2025-09-24 | `jdft_3d-9-24-2025.json.zip` | https://ndownloader.figshare.com/files/64391379 | |
+| JARVIS CFID 3D, 2021-08-18 | `cfid_3d-8-18-2021.json.zip` | https://ndownloader.figshare.com/files/29205201 | 55,723 |
+| Materials Project-derived (JARVIS `mp_3d_2020`) | `all_mp.json.zip` | https://ndownloader.figshare.com/files/26791259 | 126,335 |
+| OQMD (JARVIS CFID, 460k) | `CFID_OQMD_460k.json.zip` | https://ndownloader.figshare.com/files/24981170 | 460,046 |
+| AFLOW-2 (JARVIS CFID) | `CFID_AFLOW2.json.zip` | https://ndownloader.figshare.com/files/25453265 | 420,135 |
+| Matbench v0.1 `mp_e_form` | `matbench_mp_e_form.json.gz` | https://ml.materialsproject.org/projects/matbench_mp_e_form.json.gz | |
+| Matbench v0.1 `mp_gap` | `matbench_mp_gap.json.gz` | https://ml.materialsproject.org/projects/matbench_mp_gap.json.gz | |
+
+The MOF source tree (`arc_mof`, `core_mof_2024`, `core_mof_2025`, `csd_mof_collection`, `mofsimplify`, `mosaec_db`, `qmof`) is third-party data and is not redistributed; obtain it from the sources in the table above. The rerun checks the discovered MOF files against the historical file list of the original run.
+
+**Remaining limitation:** the original run did not record a download manifest for every third-party input, so the versions above were identified from the frozen tables rather than from download records. The independent rerun with these inputs reproduced all 17 headline checks (see `REPRODUCIBILITY.md`); a bit-for-bit rebuild is not expected across operating systems.
